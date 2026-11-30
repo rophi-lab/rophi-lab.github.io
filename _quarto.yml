@@ -36,6 +36,9 @@ website:
       - text: Join
         href: join.qmd
     tools:
+      - icon: youtube
+        href: https://www.youtube.com/@RoPhiLab
+        text: YouTube
       - icon: github
         href: https://github.com/rophi-lab
         text: GitHub

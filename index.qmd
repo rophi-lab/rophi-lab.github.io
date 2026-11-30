@@ -163,6 +163,12 @@ Principal Investigator: [Yonghyeon Lee](people.qmd#principal-investigator)
   }
 })();
 </script>
+<p class="preview-channel">
+  <a href="https://www.youtube.com/@RoPhiLab">
+    <i class="bi bi-youtube" aria-hidden="true"></i>
+    RoPhi Lab on YouTube
+  </a>
+</p>
 ```
 
 ## Join Us
