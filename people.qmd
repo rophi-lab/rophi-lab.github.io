@@ -128,6 +128,24 @@ B.S. at Yonsei ME
 :::
 :::
 
+::: {.intern-card}
+::: {.intern-bio}
+### Jungwoo Kim
+
+*Research Intern*
+
+::: {.intern-program}
+B.S. at Yonsei EE
+:::
+
+::: {.intern-interests}
+**Research interests:** Dexterous Manipulation, Tactile Sensing, Reinforcement Learning
+:::
+
+[aniso-jw.github.io](https://aniso-jw.github.io)
+:::
+:::
+
 :::
 
 ## Undergraduate Student Interns {#undergraduate-student-interns}
@@ -148,12 +166,6 @@ B.S. at SKKU AI
 
 ::: {.student-row}
 **Jinwoo Suh**
-
-B.S. at Yonsei
-:::
-
-::: {.student-row}
-**Jungwoo Kim**
 
 B.S. at Yonsei
 :::
