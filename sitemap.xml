@@ -1,31 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://rophi-lab.github.io/publications.html</loc>
-    <lastmod>2026-12-10T02:32:47.869Z</lastmod>
-  </url>
-  <url>
     <loc>https://rophi-lab.github.io/join.html</loc>
-    <lastmod>2026-12-10T02:32:47.869Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rophi-lab.github.io/research.html</loc>
-    <lastmod>2026-12-10T02:32:47.869Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rophi-lab.github.io/usg.html</loc>
-    <lastmod>2026-12-10T02:32:47.870Z</lastmod>
+    <lastmod>2026-12-10T03:21:18.288Z</lastmod>
   </url>
   <url>
     <loc>https://rophi-lab.github.io/teaching.html</loc>
-    <lastmod>2026-12-10T02:32:47.870Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rophi-lab.github.io/people.html</loc>
-    <lastmod>2026-12-10T02:32:47.869Z</lastmod>
+    <lastmod>2026-12-10T03:21:18.289Z</lastmod>
   </url>
   <url>
     <loc>https://rophi-lab.github.io/index.html</loc>
-    <lastmod>2026-12-10T02:32:47.868Z</lastmod>
+    <lastmod>2026-12-10T03:21:18.288Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rophi-lab.github.io/research.html</loc>
+    <lastmod>2026-12-10T03:21:18.289Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rophi-lab.github.io/publications.html</loc>
+    <lastmod>2026-12-10T03:21:18.288Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rophi-lab.github.io/usg.html</loc>
+    <lastmod>2026-12-10T03:21:18.289Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rophi-lab.github.io/people.html</loc>
+    <lastmod>2026-12-10T03:21:18.288Z</lastmod>
   </url>
 </urlset>
