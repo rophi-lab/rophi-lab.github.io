@@ -26,7 +26,7 @@ Also written **RoPhi** · pronounced *ROH-fai*
 :::
 
 ::: {.hero-lead}
-**Ro$\Phi$ Lab** aims to develop *general robot intelligence*—robots that can perceive, plan, act, and adapt intelligently in the physical world. Our approach integrates learning with priors from physics, geometry, and control to achieve data-efficient, robust, and generalizable robotic behavior.
+**Ro$\Phi$ Lab** aims to develop *general robot intelligence*—robots that can perceive, plan, act, and adapt intelligently in the physical world. We develop hierarchical control architectures that integrate visual, proprioceptive, and tactile feedback. We combine learning with priors from physics, geometry, and control theory to help robots react in real time, handle disturbances, and generalize to new tasks and environments.
 :::
 
 ::: {.hero-meta}
