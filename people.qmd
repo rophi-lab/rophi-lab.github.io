@@ -1,3 +1,4 @@
+
 ---
 pagetitle: "People – RoPhi Lab"
 ---
@@ -111,6 +112,12 @@ B.S. at Yonsei ME
 ## Undergraduate Student Interns {#undergraduate-student-interns}
 
 ::: {.student-list}
+
+::: {.student-row}
+**Changwoon Lee**
+
+B.S. at Yonsei
+:::
 
 ::: {.student-row}
 **Hyunjune Seo**
