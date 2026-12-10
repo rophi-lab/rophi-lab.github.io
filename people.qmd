@@ -130,7 +130,7 @@ B.S. at Yonsei ME
 
 ::: {.intern-card}
 ::: {.intern-photo}
-![](https://aniso-jw.github.io/profile.jpg){fig-alt="Portrait of Jungwoo Kim"}
+![](assets/people/jungwoo-kim.webp){fig-alt="Portrait of Jungwoo Kim"}
 :::
 ::: {.intern-bio}
 ### Jungwoo Kim
