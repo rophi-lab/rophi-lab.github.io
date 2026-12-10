@@ -69,6 +69,27 @@ B.S. at Yonsei EE
 
 ::: {.intern-card}
 ::: {.intern-photo}
+![](assets/people/hyunjune-seo.jpg){fig-alt="Portrait of Hyunjune Seo"}
+:::
+::: {.intern-bio}
+### Hyunjune Seo
+
+*Research Intern*
+
+::: {.intern-program}
+B.S. at Yonsei ME
+:::
+
+::: {.intern-interests}
+**Research interests:** Dexterous Manipulation, Reactive Grasping, Physics-Informed Learning and Control
+:::
+
+[hxxnjxnxseo.github.io](https://hxxnjxnxseo.github.io)
+:::
+:::
+
+::: {.intern-card}
+::: {.intern-photo}
 ![](assets/people/jinha-choi.jpg){fig-alt="Portrait of Jinha Choi"}
 :::
 ::: {.intern-bio}
@@ -115,12 +136,6 @@ B.S. at Yonsei ME
 
 ::: {.student-row}
 **Changwoon Lee**
-
-B.S. at Yonsei
-:::
-
-::: {.student-row}
-**Hyunjune Seo**
 
 B.S. at Yonsei
 :::
