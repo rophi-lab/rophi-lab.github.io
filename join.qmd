@@ -61,12 +61,17 @@ the essential foundations we expect you to be comfortable with before joining.
 ### Mathematics
 
 - **Linear Algebra** [Must-Know]{.must-know} — [video lectures](https://youtu.be/QVKj3LADCnA)
-- **Probability and Statistics**
+- **Probability and Statistics** [Must-Know]{.must-know}
 - **Multivariate Calculus**
 - **Differential Equations**
 - **(Optional) Differential Geometry** — for students interested in deeper geometric formulations:
   - [Lecture 1](https://youtu.be/7G4SqIboeig)
   - [Lecture 2](https://youtu.be/V49i_LM8B0E)
+
+### Physics
+
+- **Physics** [Must-Know]{.must-know} — introductory university level
+- **Dynamics** [Must-Know]{.must-know} — [*Dynamics of Mechanical Systems*](https://www.cambridge.org/core/books/dynamics-of-mechanical-systems/5665DD79F8D1E778E0D613D3BB5DC4B5)
 
 ### Learning
 
@@ -84,3 +89,7 @@ the essential foundations we expect you to be comfortable with before joining.
 
 - **Convex Optimization** — Stanford EE364A ([lecture series](https://youtu.be/kV1ru-Inzl4))
 - **Optimal Control** — [lecture notes](https://arxiv.org/abs/2610.32538)
+
+### Other Topics
+
+- **PID Control** [Must-Know]{.must-know}
