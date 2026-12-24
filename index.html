@@ -660,17 +660,23 @@ window.Quarto = {
   <dt class="col-sm-3">Adaptability</dt>
   <dd class="col-sm-9">Adjust the grasp as the robot discovers an unfamiliar tool’s weight or shape.</dd>
 </dl>
-<p>We place particular emphasis on <strong>steerability</strong>. The agent should be able to slow the screwdriver’s rotation while keeping the downward force constant. To make this possible, we study interfaces that let the agent understand what each skill can do, monitor its progress, and adjust its targets in real time.</p>
 <section id="system-1-vision-guided-motion" class="level3">
 <h3 class="anchored" data-anchor-id="system-1-vision-guided-motion">System 1 · Vision-guided motion</h3>
-<p>We study how visual attention helps a robot track moving targets and adjust its arm’s position and orientation to avoid obstacles.</p>
+<p>System 1 uses visual feedback to control the arm’s position and orientation in real time. If the cover shifts mid-reach, the robot must redirect the screwdriver toward the screw head and still avoid collisions. We study how robots shift visual attention between the target, the tool, and nearby obstacles as the task unfolds.</p>
 <p><a href="https://reactivegrasp.github.io/">Hierarchical Reactive Grasping</a> · <a href="https://www.youtube.com/@RoPhiLab">RoPhi Lab on YouTube</a></p>
 </section>
 <section id="system-0-contact-control" class="level3">
 <h3 class="anchored" data-anchor-id="system-0-contact-control">System 0 · Contact control</h3>
-<p>While System 1 guides the arm, low-level skills use proprioception and tactile feedback to detect contact, regulate force, and stabilize a grasp with little or no vision.</p>
+<p>While System 1 guides the arm, System 0 uses proprioception and tactile feedback to control contact. Even when the hand blocks the camera’s view, the robot must feel the bit settle into the slot, maintain downward force, and keep the tool from slipping. We develop low-level policies that make these adjustments with little or no vision.</p>
 <p><a href="https://reflexivegrasp.github.io/">High-Bandwidth Tactile-Reactive Control for Grasp Adjustment</a><br>
 <a href="https://blindgraspreflex.github.io/">See to Reach, Feel to Grasp</a></p>
+</section>
+<section id="steerability" class="level3">
+<h3 class="anchored" data-anchor-id="steerability">Steerability</h3>
+<p>We place particular emphasis on <strong>steerable policies</strong>, which let an agent shape how a robot performs a skill by selecting and adjusting parameters. A central challenge is designing an interface that helps the agent understand what each parameter controls and when to change it.</p>
+<p>Parameters such as speed and force are easy for people to interpret. An agent could slow the screwdriver’s rotation while keeping the downward force constant.</p>
+<p>Language is often too coarse to describe subtle differences in how fingers coordinate during a grasp. We also explore <strong>latent variables</strong> that capture these variations. An agent can learn to select useful values by observing the resulting motions, even when the variables have no clear meaning in words.</p>
+<p>Our work on <a href="https://heatmap-three-point-interface-grasping.github.io/">Steerable and Reactive Grasping</a> illustrates an interpretable interface. Moving a 3D anchor toward the stem of a wine glass, for example, biases the robot to select grasp contacts near the stem. <a href="https://arxiv.org/abs/2609.24896">Read the paper</a></p>
 <p><a href="./research.html">All research projects</a> · <a href="./publications.html">Publications</a></p>
 
 
