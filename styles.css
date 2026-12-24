@@ -134,6 +134,15 @@
   box-sizing: border-box;
 }
 
+/* Keep the homepage research topics subordinate to the section heading. */
+#research > section.level3 > h3 {
+  font-size: 1.16rem;
+  font-weight: 600;
+  line-height: 1.35;
+  margin-top: 1.6rem;
+  margin-bottom: 0.55rem;
+}
+
 .research-figures {
   display: flex;
   flex-wrap: wrap;
