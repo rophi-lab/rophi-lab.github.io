@@ -323,9 +323,9 @@ As the robot fastens the cover, an AI agent (System 2) decides when to turn the 
   <dt class="col-sm-3">Reactivity</dt>
   <dd class="col-sm-9">Respond immediately to changes in the environment, for example by redirecting a reach when the cover moves.</dd>
   <dt class="col-sm-3">Robustness</dt>
-  <dd class="col-sm-9">Maintain a stable grip despite disturbances, such as a bump to the arm.</dd>
+  <dd class="col-sm-9">Perform tasks reliably despite external disturbances, for example by maintaining a stable grip when the arm is bumped.</dd>
   <dt class="col-sm-3">Adaptability</dt>
-  <dd class="col-sm-9">Adjust the grasp as the robot discovers an unfamiliar tool’s weight or shape.</dd>
+  <dd class="col-sm-9">Adjust behavior to previously unknown conditions, for example by refining a grasp as the robot discovers a tool’s weight or shape.</dd>
 </dl>
 ```
 
