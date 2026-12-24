@@ -311,7 +311,7 @@ Principal Investigator: [Yonghyeon Lee](people.qmd#principal-investigator)
 ## Research
 
 ::: {.text-center}
-[![An AI agent selects skills to fasten a cover. System 1 uses vision to guide the screwdriver, while System 0 uses proprioception and touch to keep the bit engaged and control force.](assets/rophi-tool-use.svg){width="440" .img-fluid .border .rounded}](assets/rophi-tool-use.svg "View the full-size diagram")
+[![](assets/rophi-tool-use.svg){fig-alt="An AI agent selects skills to fasten a cover. System 1 uses vision to guide the screwdriver, while System 0 uses proprioception and touch to keep the bit engaged and control force." width="440" .img-fluid .border .rounded}](assets/rophi-tool-use.svg "View the full-size diagram")
 :::
 
 At RoΦ Lab, we focus on **System 1 and System 0**. We build motor skills that an AI agent (System 2) can select and steer in real time.
