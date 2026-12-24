@@ -346,4 +346,4 @@ While System 1 guides the arm, System 0 uses proprioception and tactile feedback
 
 Across both layers, we focus on **steerable policies** that let an agent guide a skill by adjusting its parameters in real time. We design interfaces that help the agent learn which parameters to change and when, so it can slow the screwdriver’s rotation while keeping the downward force constant. In [Steerable and Reactive Grasping](https://heatmap-three-point-interface-grasping.github.io/), we [show how a 3D anchor](https://arxiv.org/abs/2609.24896) can steer a grasp toward the stem of a wine glass. While speed, force, and position are easy to describe, subtle variations in finger coordination are harder to put into words. We also explore **latent variables** that capture these variations, allowing agents to learn which values to choose by observing the resulting motions.
 
-[All research projects](research.qmd) · [Publications](publications.qmd)
+[View all publications](publications.qmd)

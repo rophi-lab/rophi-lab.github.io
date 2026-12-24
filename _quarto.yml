@@ -27,8 +27,6 @@ website:
         href: index.qmd
       - text: People
         href: people.qmd
-      - text: Research
-        href: research.qmd
       - text: Publications
         href: publications.qmd
       # - text: Teaching

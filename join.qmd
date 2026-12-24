@@ -27,7 +27,7 @@ that you not take a delayed or missing reply personally.
 - Physics-informed learning algorithms
 - Geometric algorithms
 
-We aim to make **real-world impact** through robotics and embodied AI—building systems that perceive, plan, act, and adapt in the physical world. See [Research](research.qmd) and [Publications](publications.qmd) for current directions and papers.
+We aim to make **real-world impact** through robotics and embodied AI—building systems that perceive, plan, act, and adapt in the physical world. See our [publications](publications.qmd) for examples of our work.
 
 **Target venues:**
 
