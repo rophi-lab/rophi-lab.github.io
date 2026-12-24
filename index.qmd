@@ -316,28 +316,30 @@ We see the hierarchical control architecture shown below as a promising path tow
 [![](assets/rophi-tool-use.svg){fig-alt="An AI agent selects skills to fasten a cover. System 1 uses vision to guide the screwdriver, while System 0 uses proprioception and touch to keep the bit engaged and control force." width="440" .img-fluid .border .rounded}](assets/rophi-tool-use.svg "View the full-size diagram")
 :::
 
-At RoΦ Lab, we focus on **System 1 and System 0**. We build motor skills that an AI agent (System 2) can select and steer in real time.
+As the robot fastens the cover, an AI agent (System 2) decides when to turn the screwdriver, realign the bit, or move to the next screw. At RoΦ Lab, we focus on **System 1 and System 0**, which guide motion and control contact. Across both layers, we design motor skills with three priorities in mind.
 
 ```{=html}
 <dl class="row mt-3 mb-0">
   <dt class="col-sm-3">Reactivity</dt>
-  <dd class="col-sm-9">Respond immediately to changes in the environment, such as a target moving mid-reach.</dd>
+  <dd class="col-sm-9">Respond immediately to changes in the environment, for example by redirecting a reach when the cover moves.</dd>
   <dt class="col-sm-3">Robustness</dt>
-  <dd class="col-sm-9">Maintain control despite disturbances, such as a bump to the arm.</dd>
+  <dd class="col-sm-9">Maintain a stable grip despite disturbances, such as a bump to the arm.</dd>
   <dt class="col-sm-3">Adaptability</dt>
-  <dd class="col-sm-9">Adjust the grasp as the robot discovers an unfamiliar object’s weight or shape.</dd>
+  <dd class="col-sm-9">Adjust the grasp as the robot discovers an unfamiliar tool’s weight or shape.</dd>
 </dl>
 ```
 
+We place particular emphasis on **steerability**. The agent should be able to slow the screwdriver’s rotation while keeping the downward force constant. To make this possible, we study interfaces that let the agent understand what each skill can do, monitor its progress, and adjust its targets in real time.
+
 ### System 1 · Vision-guided motion
 
-We study how robots use visual attention to track moving targets and adjust the arm’s position and orientation to avoid obstacles.
+We study how visual attention helps a robot track moving targets and adjust its arm’s position and orientation to avoid obstacles.
 
 [Hierarchical Reactive Grasping](https://reactivegrasp.github.io/) · [RoPhi Lab on YouTube](https://www.youtube.com/@RoPhiLab)
 
 ### System 0 · Contact control
 
-We develop low-level skills that use proprioception and tactile feedback to detect contact, regulate force, and stabilize grasps with little or no vision.
+While System 1 guides the arm, low-level skills use proprioception and tactile feedback to detect contact, regulate force, and stabilize a grasp with little or no vision.
 
 [High-Bandwidth Tactile-Reactive Control for Grasp Adjustment](https://reflexivegrasp.github.io/)\
 [See to Reach, Feel to Grasp](https://blindgraspreflex.github.io/)
