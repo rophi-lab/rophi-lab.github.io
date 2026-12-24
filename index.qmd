@@ -333,7 +333,7 @@ As the robot fastens the cover, an AI agent (System 2) decides when to turn the 
 
 System 1 uses visual feedback to control the arm’s position and orientation in real time. If the cover shifts mid-reach, the robot must redirect the screwdriver toward the screw head and still avoid collisions. We study how robots shift visual attention between the target, the tool, and nearby obstacles as the task unfolds.
 
-[Hierarchical Reactive Grasping](https://reactivegrasp.github.io/) · [RoPhi Lab on YouTube](https://www.youtube.com/@RoPhiLab)
+[Hierarchical Reactive Grasping](https://reactivegrasp.github.io/) · [Watch the demo on YouTube](https://www.youtube.com/watch?v=omPNzPHzkBk)
 
 ### System 0 · Contact control
 
