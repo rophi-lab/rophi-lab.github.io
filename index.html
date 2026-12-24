@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.11.9">
+<meta name="generator" content="quarto-1.11.10">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -26,27 +26,7 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
-/* CSS for citations */
-div.csl-bib-body { }
-div.csl-entry {
-  clear: both;
-  margin-bottom: 0em;
-}
-.hanging-indent div.csl-entry {
-  margin-left:2em;
-  text-indent:-2em;
-}
-div.csl-left-margin {
-  min-width:2em;
-  float:left;
-}
-div.csl-right-inline {
-  margin-left:2em;
-  padding-left:1em;
-}
-div.csl-indent {
-  margin-left: 2em;
-}</style>
+</style>
 
 
 <script src="site_libs/quarto-nav/quarto-nav.js"></script>
@@ -64,14 +44,14 @@ div.csl-indent {
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-76fa0636f8f0471db87466b1bb44c0ae.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-df27c1ccabdfc5ec22fb4ade1aab062c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-ee288bb5b67b9b89c63cec62477c46e0.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-df27c1ccabdfc5ec22fb4ade1aab062c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-425c6dbd878093e3b18ab035c7f6879f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-0c8d74797abcc8b76dd4d6a540eca08f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-425c6dbd878093e3b18ab035c7f6879f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -134,14 +114,10 @@ window.Quarto = {
 <link rel="stylesheet" href="styles.css">
 <meta property="og:title" content="RoPhi Lab">
 <meta property="og:description" content="Robotics and Physical Artificial Intelligence Lab">
-<meta property="og:image" content="https://rophi-lab.github.io/assets/modular_hierarchical_approach_V2.png">
-<meta property="og:image:alt" content="Diagram of a modular hierarchical robot control architecture">
-<meta property="og:image:height" content="858">
-<meta property="og:image:width" content="804">
+<meta property="og:image" content="https://rophi-lab.github.io/assets/rophi-tool-use.svg">
 <meta name="twitter:title" content="RoPhi Lab">
 <meta name="twitter:description" content="Robotics and Physical Artificial Intelligence Lab">
-<meta name="twitter:image" content="https://rophi-lab.github.io/assets/modular_hierarchical_approach_V2.png">
-<meta name="twitter:image:alt" content="Diagram of a modular hierarchical robot control architecture">
+<meta name="twitter:image" content="https://rophi-lab.github.io/assets/rophi-tool-use.svg">
 <meta name="twitter:card" content="summary_large_image">
 </head>
 
@@ -669,66 +645,40 @@ window.Quarto = {
 </section>
 <section id="research" class="level2">
 <h2 class="anchored" data-anchor-id="research">Research</h2>
-<p>The idea that <strong>intelligence must have a body</strong>, articulated in Brooks’s early 1990s work <span class="citation" data-cites="brooks1990elephants">(<a href="#ref-brooks1990elephants" role="doc-biblioref">Brooks, 1990</a>)</span>, challenged the traditional view of intelligence as disembodied reasoning and stressed its grounding in real-world interaction. <span class="citation" data-cites="pfeifer2001understanding">Pfeifer &amp; Scheier (<a href="#ref-pfeifer2001understanding" role="doc-biblioref">2001</a>)</span> later formalized this perspective as <strong>embodied intelligence</strong>. Brooks’s <em>subsumption architecture</em> <span class="citation" data-cites="brooks1986robust">(<a href="#ref-brooks1986robust" role="doc-biblioref">Brooks, 1986</a>)</span> showed that intelligent behavior can emerge from <em>layered, loosely coupled modules</em> running <em>asynchronously and in parallel</em>, with higher layers shaping—but not micromanaging—the reactive layers below. <em>We take this layered, modular structure as a blueprint for general embodied intelligence.</em></p>
-<p><a href="#fig-modular-hierarchy" class="quarto-xref">Figure&nbsp;1</a> illustrates an exemplar hierarchical, modular control architecture for robotic manipulation. Because each layer operates at its own timescale, the stack stays robust: fast low-level controllers need not wait for slower modules, so delay or noise in one layer is less likely to destabilize the system, while higher layers can still subsume lower ones when needed. The modular design also improves explainability, debuggability, and scalability.</p>
-<div class="research-figures">
-<div id="fig-modular-hierarchy" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-cap="*Subsumption*-style layers: perception, reasoning, planning, control, and actuation." alt="Diagram of a modular hierarchical robot control architecture">
-<figure class="quarto-float quarto-float-fig figure">
-<div aria-describedby="fig-modular-hierarchy-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="assets/modular_hierarchical_approach_V2.png" class="img-fluid figure-img" data-fig-cap="*Subsumption*-style layers: perception, reasoning, planning, control, and actuation." alt="Diagram of a modular hierarchical robot control architecture">
-</div>
-<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-modular-hierarchy-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;1: Modular hierarchical control architecture.
-</figcaption>
+<div class="text-center">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="assets/rophi-tool-use.svg" title="View the full-size diagram"><img src="assets/rophi-tool-use.svg" class="img-fluid border rounded figure-img" width="440"></a></p>
+<figcaption>An AI agent selects skills to fasten a cover. System 1 uses vision to guide the screwdriver, while System 0 uses proprioception and touch to keep the bit engaged and control force.</figcaption>
 </figure>
 </div>
 </div>
-<p>Our research agenda has two broad directions. The first is to develop <strong>a physical intelligence layer</strong>: a physical policy that enables reactive, robust, safe, and generalizable robot behavior. Pure trajectory-based imitation learning or reinforcement learning often struggles to generalize to unseen observations and tasks. We believe that leveraging appropriate priors from generative models, <em>physics, geometry, and control theory</em> is key to building such a layer (<a href="#fig-policy-layer" class="quarto-xref">Figure&nbsp;2</a>).</p>
-<p>The second direction is to design <strong>the interfaces that connect this physical intelligence layer to the broader robotic system</strong>, including task representation, multimodal sensing, actuation, and the world models (<a href="#fig-interfaces" class="quarto-xref">Figure&nbsp;3</a>). A central challenge is to find the right level of abstraction for task representation. The representation should not be overly constrained, so that the low-level controller retains sufficient freedom and redundancy, but it should also be informative enough to enable real-time action generation. Developing such balanced task representations is an important research direction.</p>
-<p>Another key question is how to properly integrate tactile and visual feedback. Rather than simply vectorizing all sensory inputs and ignoring their physical structure, we aim to exploit the geometric and physical structure of multimodal signals, such as contact locations, surface normals, force distributions, object geometry, and motion constraints.</p>
-<p>Finally, online adaptation is essential, since real-world robotic systems inevitably face unmodeled effects, changing environments, and partial observations. To address this, we aim to develop statistically efficient few-shot online adaptation algorithms that can rapidly update the robot’s behavior using limited real-world interaction.</p>
-<div class="research-figures research-figures-duo">
-<div id="fig-policy-layer" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Diagram of the physical intelligence policy layer">
-<figure class="quarto-float quarto-float-fig figure">
-<div aria-describedby="fig-policy-layer-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="assets/policy.png" class="img-fluid figure-img" alt="Diagram of the physical intelligence policy layer">
-</div>
-<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-policy-layer-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;2: Physical intelligence — policies grounded in physics, geometry, and control theory.
-</figcaption>
-</figure>
-</div>
-<div id="fig-interfaces" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Diagram of interfaces between control modules">
-<figure class="quarto-float quarto-float-fig figure">
-<div aria-describedby="fig-interfaces-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="assets/interfaces.png" class="img-fluid figure-img" alt="Diagram of interfaces between control modules">
-</div>
-<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-interfaces-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;3: Interfaces between layers.
-</figcaption>
-</figure>
-</div>
-</div>
-<p>See the <a href="./research.html">Research</a> page for current projects and the <a href="./publications.html">Publications</a> page for our papers.</p>
+<p>At RoΦ Lab, we focus on <strong>System 1 and System 0</strong>. We build motor skills that an AI agent (System 2) can select and steer in real time.</p>
+<dl class="row mt-3 mb-0">
+  <dt class="col-sm-3">Reactivity</dt>
+  <dd class="col-sm-9">Respond immediately to changes in the environment, such as a target moving mid-reach.</dd>
+  <dt class="col-sm-3">Robustness</dt>
+  <dd class="col-sm-9">Maintain control despite disturbances, such as a bump to the arm.</dd>
+  <dt class="col-sm-3">Adaptability</dt>
+  <dd class="col-sm-9">Adjust the grasp as the robot discovers an unfamiliar object’s weight or shape.</dd>
+</dl>
+<section id="system-1-vision-guided-motion" class="level3">
+<h3 class="anchored" data-anchor-id="system-1-vision-guided-motion">System 1 · Vision-guided motion</h3>
+<p>We study how robots use visual attention to track moving targets and adjust the arm’s position and orientation to avoid obstacles.</p>
+<p><a href="https://reactivegrasp.github.io/">Hierarchical Reactive Grasping</a> · <a href="https://www.youtube.com/@RoPhiLab">RoPhi Lab on YouTube</a></p>
+</section>
+<section id="system-0-contact-control" class="level3">
+<h3 class="anchored" data-anchor-id="system-0-contact-control">System 0 · Contact control</h3>
+<p>We develop low-level skills that use proprioception and tactile feedback to detect contact, regulate force, and stabilize grasps with little or no vision.</p>
+<p><a href="https://reflexivegrasp.github.io/">High-Bandwidth Tactile-Reactive Control for Grasp Adjustment</a><br>
+<a href="https://blindgraspreflex.github.io/">See to Reach, Feel to Grasp</a></p>
+<p><a href="./research.html">All research projects</a> · <a href="./publications.html">Publications</a></p>
 
 
 </section>
-<section id="bibliography" class="level1 unnumbered">
-
-
 </section>
 
-<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" role="doc-bibliography" id="quarto-bibliography"><h2 class="anchored quarto-appendix-heading">References</h2><div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" data-line-spacing="2" role="list">
-<div id="ref-brooks1986robust" class="csl-entry" role="listitem">
-Brooks, R. A. (1986). A robust layered control system for a mobile robot. <em>IEEE Journal on Robotics and Automation</em>, <em>2</em>(1), 14–23.
-</div>
-<div id="ref-brooks1990elephants" class="csl-entry" role="listitem">
-Brooks, R. A. (1990). Elephants don’t play chess. <em>Robotics and Autonomous Systems</em>, <em>6</em>(1-2), 3–15.
-</div>
-<div id="ref-pfeifer2001understanding" class="csl-entry" role="listitem">
-Pfeifer, R., &amp; Scheier, C. (2001). <em>Understanding intelligence</em>. MIT Press.
-</div>
-</div></section></div></main> <!-- /main -->
+</main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     // Ensure there is a toggle, if there isn't float one in the top right
