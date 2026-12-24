@@ -673,10 +673,7 @@ window.Quarto = {
 </section>
 <section id="steerability" class="level3">
 <h3 class="anchored" data-anchor-id="steerability">Steerability</h3>
-<p>We place particular emphasis on <strong>steerable policies</strong>, which let an agent shape how a robot performs a skill by selecting and adjusting parameters. A central challenge is designing an interface that helps the agent understand what each parameter controls and when to change it.</p>
-<p>Parameters such as speed and force are easy for people to interpret. An agent could slow the screwdriver’s rotation while keeping the downward force constant.</p>
-<p>Language is often too coarse to describe subtle differences in how fingers coordinate during a grasp. We also explore <strong>latent variables</strong> that capture these variations. An agent can learn to select useful values by observing the resulting motions, even when the variables have no clear meaning in words.</p>
-<p>Our work on <a href="https://heatmap-three-point-interface-grasping.github.io/">Steerable and Reactive Grasping</a> illustrates an interpretable interface. Moving a 3D anchor toward the stem of a wine glass, for example, biases the robot to select grasp contacts near the stem. <a href="https://arxiv.org/abs/2609.24896">Read the paper</a></p>
+<p>Across both layers, we focus on <strong>steerable policies</strong> that let an agent guide a skill by adjusting its parameters in real time. We design interfaces that help the agent learn which parameters to change and when, so it can slow the screwdriver’s rotation while keeping the downward force constant. In <a href="https://heatmap-three-point-interface-grasping.github.io/">Steerable and Reactive Grasping</a>, we <a href="https://arxiv.org/abs/2609.24896">show how a 3D anchor</a> can steer a grasp toward the stem of a wine glass. While speed, force, and position are easy to describe, subtle variations in finger coordination are harder to put into words. We also explore <strong>latent variables</strong> that capture these variations, allowing agents to learn which values to choose by observing the resulting motions.</p>
 <p><a href="./research.html">All research projects</a> · <a href="./publications.html">Publications</a></p>
 
 
